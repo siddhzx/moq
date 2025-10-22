@@ -64,6 +64,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.9.5](https://github.com/kixelated/moq/compare/moq-relay-v0.9.4...moq-relay-v0.9.5) - 2025-10-22
+
+### Other
+
+- update Cargo.lock dependencies
+
 ## [0.9.4](https://github.com/kixelated/moq/compare/moq-relay-v0.9.3...moq-relay-v0.9.4) - 2025-10-18
 
 ### Other
